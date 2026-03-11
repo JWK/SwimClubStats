@@ -16,7 +16,7 @@
     <!-- EF Core SQLite provider -->
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.0-preview.2.25163.2" />
     <!-- EF Core design-time tools (migrations) -->
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.0-preview.2.25163.2" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.4" />
   </ItemGroup>
 
   <ItemGroup Label="Scraping">
