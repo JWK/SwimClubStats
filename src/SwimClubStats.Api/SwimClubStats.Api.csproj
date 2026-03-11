@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>SwimClubStats.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SwimClubStats.SharedKernel\SwimClubStats.SharedKernel.csproj" />
+    <ProjectReference Include="..\Modules\SwimClubStats.Modules.Swimmers\SwimClubStats.Modules.Swimmers.csproj" />
+    <ProjectReference Include="..\Modules\SwimClubStats.Modules.Sync\SwimClubStats.Modules.Sync.csproj" />
+    <ProjectReference Include="..\Modules\SwimClubStats.Modules.Rankings\SwimClubStats.Modules.Rankings.csproj" />
+  </ItemGroup>
+
+</Project>

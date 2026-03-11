@@ -1,0 +1,9 @@
+# SwimClubStats Code Owners
+# These users will be automatically requested for review on PRs
+
+# Default owner for everything
+* @JWK
+
+# Module-specific ownership (expand as team grows)
+# src/Modules/SwimClubStats.Modules.Sync/ @sync-maintainer
+# src/Modules/SwimClubStats.Modules.Rankings/ @rankings-maintainer

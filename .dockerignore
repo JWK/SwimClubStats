@@ -1,0 +1,41 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.vs
+.vscode
+.idea
+*.swp
+
+# Build output
+**/bin
+**/obj
+
+# Test results
+**/TestResults
+
+# Documentation (not needed in image)
+docs/
+*.md
+!README.md
+
+# CI/CD
+.github
+
+# Claude
+.claude
+
+# SQLite data
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker files (prevent recursive context)
+Dockerfile*
+docker-compose*

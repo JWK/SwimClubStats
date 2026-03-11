@@ -1,0 +1,24 @@
+services:
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/src
+      - swimclubstats-data:/src/data
+      - nuget-cache:/root/.nuget/packages
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:5000
+      - DOTNET_USE_POLLING_FILE_WATCHER=1
+      - SwimClubStats__ClubCode=NED.04-003
+      - SwimClubStats__ClubName=Dedemsvaart-AC
+      - SwimClubStats__Database__ConnectionString=Data Source=./data/swimclubstats.db
+      - SwimClubStats__Sync__EnableBackgroundSync=false
+    working_dir: /src
+
+volumes:
+  swimclubstats-data:
+  nuget-cache:

@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5000:8080"
+    volumes:
+      - swimclubstats-data:/app/data
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - SwimClubStats__ClubCode=NED.04-003
+      - SwimClubStats__ClubName=Dedemsvaart-AC
+      - SwimClubStats__Database__ConnectionString=Data Source=/app/data/swimclubstats.db
+      - SwimClubStats__Sync__EnableBackgroundSync=true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  swimclubstats-data:

@@ -1,0 +1,15 @@
+# Development container with full SDK, EF tools, and hot reload
+FROM mcr.microsoft.com/dotnet/sdk:10.0-preview
+
+# Install EF Core tools
+RUN dotnet tool install --global dotnet-ef
+ENV PATH="$PATH:/root/.dotnet/tools"
+
+# Install curl for health checks
+RUN apt-get update && apt-get install -y curl && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /src
+
+# Default: keep container running for exec commands
+ENTRYPOINT ["dotnet"]
+CMD ["watch", "run", "--project", "src/SwimClubStats.Api/SwimClubStats.Api.csproj"]

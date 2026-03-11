@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>SwimClubStats.Modules.Rankings</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\SwimClubStats.SharedKernel\SwimClubStats.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>

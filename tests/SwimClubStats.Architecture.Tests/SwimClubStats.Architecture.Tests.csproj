@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>SwimClubStats.Architecture.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+    <PackageReference Include="xunit.analyzers" PrivateAssets="all" />
+    <PackageReference Include="FluentAssertions" />
+    <PackageReference Include="NetArchTest.Rules" />
+  </ItemGroup>
+
+  <!-- Reference all modules + shared kernel to test boundaries -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SwimClubStats.Api\SwimClubStats.Api.csproj" />
+    <ProjectReference Include="..\..\src\SwimClubStats.SharedKernel\SwimClubStats.SharedKernel.csproj" />
+    <ProjectReference Include="..\..\src\Modules\SwimClubStats.Modules.Swimmers\SwimClubStats.Modules.Swimmers.csproj" />
+    <ProjectReference Include="..\..\src\Modules\SwimClubStats.Modules.Sync\SwimClubStats.Modules.Sync.csproj" />
+    <ProjectReference Include="..\..\src\Modules\SwimClubStats.Modules.Rankings\SwimClubStats.Modules.Rankings.csproj" />
+  </ItemGroup>
+
+</Project>
