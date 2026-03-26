@@ -5,7 +5,7 @@
 
   <ItemGroup Label="Analyzers">
     <!-- Enforces .NET best practices: CancellationToken, async, dispose, etc. -->
-    <PackageVersion Include="Meziantou.Analyzer" Version="2.0.182" />
+    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.22" />
     <!-- SonarSource static analysis for C# -->
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.6.0.109851" />
     <!-- Roslyn-based code analysis and refactoring -->
