@@ -31,7 +31,7 @@ COPY src/ src/
 RUN dotnet publish src/SwimClubStats.Api/SwimClubStats.Api.csproj -c Release -o /app/publish --no-restore
 
 # Stage 2: Runtime
-FROM mcr.microsoft.com/dotnet/aspnet:10.0-preview AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0-preview AS runtime
 WORKDIR /app
 
 # Create data directory for SQLite
